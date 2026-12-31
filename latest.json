@@ -1,9 +1,9 @@
 {
- "code": 4,
- "name": "3.1",
- "file": "PhoneCheckup-3.1.apk",
- "sha256": "ae217de7dd971f87b2056ec07e1158865bca266b8437cac8c6fe34ce8fdd84a8",
- "size": 734781,
- "notes": "Spy check, network and Bluetooth tools, ask my phone, travel mode, USB backup, charger tester, search, and a new look with themes and a health score.",
+ "code": 5,
+ "name": "3.2",
+ "file": "PhoneCheckup-3.2.apk",
+ "sha256": "e2e1cd148372b4947469fa3834a86977055e2f9f7406a1e255f4408b8073b6bc",
+ "size": 742973,
+ "notes": "Fixes the battery figures and the Wi-Fi check, names devices on your Wi-Fi, lets you mark a flagged app as OK, and adds free on-device web protection.",
  "security": true
 }
