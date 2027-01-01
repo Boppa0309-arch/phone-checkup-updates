@@ -1,9 +1,9 @@
 {
- "code": 5,
- "name": "3.2",
- "file": "PhoneCheckup-3.2.apk",
- "sha256": "e2e1cd148372b4947469fa3834a86977055e2f9f7406a1e255f4408b8073b6bc",
- "size": 742973,
- "notes": "Fixes the battery figures and the Wi-Fi check, names devices on your Wi-Fi, lets you mark a flagged app as OK, and adds free on-device web protection.",
- "security": true
+ "code": 6,
+ "name": "3.3",
+ "file": "PhoneCheckup-3.3.apk",
+ "sha256": "544ce57a982e53cfd68f4ae3b6adcfd0052d3939605cffa1cb704e0b65c48ba7",
+ "size": 755261,
+ "notes": "Two new tools — Permission spring-clean and Backup check — plus a tidier Tools tab with one 'Sort my phone' screen.",
+ "security": false
 }
