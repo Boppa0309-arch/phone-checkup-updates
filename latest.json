@@ -1,9 +1,9 @@
 {
- "code": 10,
- "name": "3.7",
- "file": "PhoneCheckup-3.7.apk",
- "sha256": "48cc5d4f6eb25638b8d585cc2a9f4254e0c9352a5fd996bf20971f56b9573de9",
+ "code": 11,
+ "name": "3.8",
+ "file": "PhoneCheckup-3.8.apk",
+ "sha256": "da7e568bf08da68f07679f283b21ecd09b099908c3ac137bacf8611b62544349",
  "size": 849469,
- "notes": "Everyday tools: document scanner, private notes, receipts and renewal reminders, overnight battery, phone speed, where I parked, heat and noisy apps. Plus Ignore on every security item, a What's new list, and a screen light for break-in photos.",
+ "notes": "You can now ignore items on the phone health check too, and ignore flagged apps one at a time in the spy check.",
  "security": false
 }

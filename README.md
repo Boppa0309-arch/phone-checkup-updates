@@ -28,7 +28,7 @@ The app only installs a file signed with its own key, and checks that signature 
 **Safety and privacy**
 - A security check of your phone's settings, with one-tap links to fix each one
 - Spy check for known monitoring and stalkerware apps
-- Break-in photos if someone fails your lock three times
+- Break-in photos if someone fails the app's own lock or the private vault three times (this is the app's lock, not your phone's lock screen)
 - Permission spring-clean, backup check, password maker and spam-call help
 - Mark anything you trust as OK, so it stops being flagged
 
@@ -46,6 +46,7 @@ Some of these open Android's own settings pages, because Android doesn't let an 
 
 ## Version history
 
+- **3.8** — Ignore anything on the phone health check too, and ignore flagged apps one at a time in the spy check.
 - **3.7** — Everyday tools: document scanner, private notes, receipts and renewal reminders, overnight battery, phone speed, where I parked, heat and noisy apps. Ignore on every security item, a What's new list, and a screen light for break-in photos.
 - **3.6** — A My connection screen, risky Wi-Fi and SIM alerts, a drop-out log, mobile data by app, brighter break-in photos, and a crash note.
 - **3.5** — Open break-in photos full size and save them to the gallery; every warning opens the exact settings page; ignore a flagged app you trust.
