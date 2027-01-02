@@ -1,9 +1,9 @@
 {
- "code": 9,
- "name": "3.6",
- "file": "PhoneCheckup-3.6.apk",
- "sha256": "9fee9b8585a9bae02cb8f69c2b30ada9f2a529ba3bfc32a80d8f33e22db86df1",
- "size": 800317,
- "notes": "A My connection screen, risky Wi-Fi and SIM alerts, a drop-out log, mobile data by app, brighter break-in photos, and a crash note.",
+ "code": 10,
+ "name": "3.7",
+ "file": "PhoneCheckup-3.7.apk",
+ "sha256": "48cc5d4f6eb25638b8d585cc2a9f4254e0c9352a5fd996bf20971f56b9573de9",
+ "size": 849469,
+ "notes": "Everyday tools: document scanner, private notes, receipts and renewal reminders, overnight battery, phone speed, where I parked, heat and noisy apps. Plus Ignore on every security item, a What's new list, and a screen light for break-in photos.",
  "security": false
 }
