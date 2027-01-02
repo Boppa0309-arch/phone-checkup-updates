@@ -1,9 +1,9 @@
 {
- "code": 7,
- "name": "3.4",
- "file": "PhoneCheckup-3.4.apk",
- "sha256": "d2fdafcebce1cfd361666ef0843a6fdaab7188e62d9610168a37e39666a4223a",
- "size": 767549,
- "notes": "Fixes a crash in Backup check, plus two new tools: a password maker and help with spam calls and texts.",
- "security": true
+ "code": 8,
+ "name": "3.5",
+ "file": "PhoneCheckup-3.5.apk",
+ "sha256": "e7400746bc1a3f30ae56dad809b66732e044b64a9887c21ae30a87a4cf7a0a00",
+ "size": 771645,
+ "notes": "View and save break-in photos, Open buttons go straight to the right settings page, and an Ignore for apps you trust.",
+ "security": false
 }
