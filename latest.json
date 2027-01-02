@@ -1,9 +1,9 @@
 {
- "code": 8,
- "name": "3.5",
- "file": "PhoneCheckup-3.5.apk",
- "sha256": "e7400746bc1a3f30ae56dad809b66732e044b64a9887c21ae30a87a4cf7a0a00",
- "size": 771645,
- "notes": "View and save break-in photos, Open buttons go straight to the right settings page, and an Ignore for apps you trust.",
+ "code": 10,
+ "name": "3.6",
+ "file": "PhoneCheckup-3.6.apk",
+ "sha256": "9fee9b8585a9bae02cb8f69c2b30ada9f2a529ba3bfc32a80d8f33e22db86df1",
+ "size": 800317,
+ "notes": "A My connection screen, risky Wi-Fi and SIM alerts, a drop-out log, mobile data by app, brighter break-in photos, and a crash note.",
  "security": false
 }
