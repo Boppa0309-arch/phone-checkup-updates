@@ -1,9 +1,9 @@
 {
- "code": 11,
- "name": "3.8",
- "file": "PhoneCheckup-3.8.apk",
- "sha256": "da7e568bf08da68f07679f283b21ecd09b099908c3ac137bacf8611b62544349",
- "size": 849469,
- "notes": "You can now ignore items on the phone health check too, and ignore flagged apps one at a time in the spy check.",
+ "code": 12,
+ "name": "3.9",
+ "file": "PhoneCheckup-3.9.apk",
+ "sha256": "b7b478e27db6edb6a67aac2db500eca5e77052f972c7e9f0b4ffbd219fe2c7f1",
+ "size": 861757,
+ "notes": "A Phone updates screen (what your phone has now and what's coming), a Move my passwords guide, and security hardening for the spy-app list.",
  "security": false
 }

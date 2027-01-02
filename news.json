@@ -1,0 +1,23 @@
+[
+ {
+  "title": "December 2026 security update",
+  "detail": "Rolled out to the Galaxy S25 series, with around 100 security fixes. If you haven't had it, check for updates.",
+  "source": "SamMobile, December 2026",
+  "link": "https://www.sammobile.com/news/new-update-for-galaxy-s25-brings-december-2026-security-patch/",
+  "confirmed": true
+ },
+ {
+  "title": "One UI 8.5",
+  "detail": "Samsung's One UI 8.5 update finished its wide rollout, so your S25 should already have it.",
+  "source": "9to5Google, May 2026",
+  "link": "https://9to5google.com/2026/05/11/samsung-one-ui-8-5-galaxy-update-list/",
+  "confirmed": true
+ },
+ {
+  "title": "One UI 9 (Android 17)",
+  "detail": "Samsung's next big version. It usually reaches the S25 series some months after the newest phones. Exact timing for your phone isn't official yet.",
+  "source": "PhoneArena, expectations",
+  "link": "https://www.phonearena.com/one-ui-9-release-date-features-news-compatible-phones",
+  "confirmed": false
+ }
+]

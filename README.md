@@ -9,6 +9,7 @@ This page is where the app gets its updates. The app checks here for a newer ver
 - `latest.json` — details of the newest version.
 - `PhoneCheckup-*.apk` — the app files.
 - `spyware.txt` — the list of known spying apps (from Echap, echap.eu.org, CC-BY 4.0).
+- `news.json` — short, sourced notes about phone updates, shown on the app's Phone updates screen.
 
 The app only installs a file signed with its own key, and checks that signature before installing. That means an update can only come from the real app, not from someone pretending to be it.
 
@@ -40,12 +41,15 @@ The app only installs a file signed with its own key, and checks that signature 
 **Everyday tools**
 - Document scanner (photos into one PDF), private notes, receipts and renewal reminders
 - Where I parked, a "before a repair" checklist and an emergency-settings guide
+- A Phone updates screen (what your phone has now, and what's coming from Samsung)
+- A Move my passwords guide to an established password manager
 - Search, home shortcuts, themes and a simple mode
 
 Some of these open Android's own settings pages, because Android doesn't let an app change everything by itself. Where that's the case, the app says so.
 
 ## Version history
 
+- **3.9** — A Phone updates screen and a Move my passwords guide, plus security hardening so the spy-app list always comes from the official page.
 - **3.8** — Ignore anything on the phone health check too, and ignore flagged apps one at a time in the spy check.
 - **3.7** — Everyday tools: document scanner, private notes, receipts and renewal reminders, overnight battery, phone speed, where I parked, heat and noisy apps. Ignore on every security item, a What's new list, and a screen light for break-in photos.
 - **3.6** — A My connection screen, risky Wi-Fi and SIM alerts, a drop-out log, mobile data by app, brighter break-in photos, and a crash note.
